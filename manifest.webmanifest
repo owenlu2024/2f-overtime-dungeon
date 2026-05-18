@@ -1,0 +1,16 @@
+{
+  "name": "2F Overtime Dungeon",
+  "short_name": "2F Dungeon",
+  "description": "2楼加班副本：8bit 像素风加班记录器",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#061121",
+  "theme_color": "#1499ff",
+  "icons": [
+    {
+      "src": "./assets/icons/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "2f-overtime-dungeon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2楼加班副本：8bit 像素风加班记录器，静态网页，适合 GitHub Pages 和 Vercel。",
+  "scripts": {
+    "dev": "npx serve . -l 5173",
+    "serve": "npx serve . -l 5173",
+    "check": "node --check assets/js/app.js"
+  },
+  "keywords": [
+    "overtime",
+    "8bit",
+    "pixel-art",
+    "github-pages",
+    "vercel",
+    "static-site"
+  ],
+  "license": "UNLICENSED"
+}
